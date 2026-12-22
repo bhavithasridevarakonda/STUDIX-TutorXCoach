@@ -1,116 +1,171 @@
-# STUDIX
-### AI-Powered Personal Learning and Career Development Platform
+# Studix
 
-STUDIX is an AI-powered student companion designed to simplify academic learning, examination preparation, and technical career development through personalized AI assistance.
+**An AI-Powered Personal Learning, Examination, and Career Development Platform**
 
-The platform brings together two specialized AI workspaces: an **AI Exam Tutor** for academic learning and an **AI Career Coach** for technical skill development and career guidance.
+## About :
 
-With centralized student information, learning progress tracking, and shared contextual memory, LUMORA aims to provide a continuous and personalized learning experience.
+Studix is an AI-powered learning platform designed to support students throughout their academic and career journeys. It combines intelligent exam preparation, personalized career guidance, learning progress tracking, and contextual AI memory in one platform.
 
-## Features
+The goal is to create a continuous learning experience where students can manage their academic goals, strengthen technical skills, and prepare for future career opportunities.
+
+## Key Features
 
 ### 1. AI Exam Tutor
-- Organizes semester-wise academic information and subjects.
-- Assists with university examination preparation.
-- Supports learning through textbooks, notes, and previous-year question papers.
-- Provides topic-wise explanations and revision assistance.
-- Helps identify difficult topics and learning gaps.
+- Provides explanations for academic concepts and difficult topics.
+- Generates short, 2-mark, 5-mark, and 10-mark answers.
+- Helps with programming examples and step-by-step problem-solving.
+- Generates important questions, MCQs, and mock assessments.
+- Supports learning through uploaded notes, documents, and study materials.
 
 ### 2. AI Career Coach
-- Creates personalized technical learning roadmaps.
-- Supports Data Structures and Algorithms (DSA) practice.
-- Tracks technical skill development.
-- Provides career guidance and interview preparation.
-- Helps identify skill gaps and improvement areas.
+- Provides personalized career guidance and learning roadmaps.
+- Helps students improve programming and technical skills.
+- Supports coding practice, DSA preparation, and interview preparation.
+- Recommends learning activities based on career goals and current skill levels.
 
-### 3. Persistent Memory
-- Maintains shared student context across Tutor and Coach.
-- Supports continuity across AI interactions.
-- Retains relevant academic and career-related information.
-- Enables contextual and personalized recommendations.
+### 3. Persistent AI Memory
+- Maintains relevant student information and learning context.
+- Connects academic and career-related conversations.
+- Uses previous learning interactions to provide more contextual responses.
+- Supports personalized recommendations across sessions.
 
-### 4. Student Dashboard
-- Centralized academic and career overview.
-- Semester and subject information.
-- Study hours and learning streaks.
-- Academic and technical progress tracking.
-- Personalized daily learning activities.
+### 4. Document Intelligence
+- Supports academic document uploads.
+- Extracts and processes document content.
+- Uses Retrieval-Augmented Generation (RAG) to provide context-aware responses.
+- Retrieves relevant information from uploaded study materials.
 
-### 5. Learning Progress and AI Guidance
-- Tracks learning activities and development progress.
-- Provides personalized revision recommendations.
-- Helps students maintain consistent learning habits.
-- Supports academic and career goal management.
+### 5. Student Dashboard
+- Displays academic and career development summaries.
+- Provides quick access to Tutor and Coach.
+- Shows recent activities, learning tasks, and progress.
+- Presents personalized learning recommendations.
 
-## How It Works
+### 6. Progress Analytics and Learning History
+- Tracks completed learning activities and tasks.
+- Monitors skill development and study progress.
+- Identifies weak areas and revision requirements.
+- Provides learning summaries and weekly progress reports.
 
-STUDIX provides two interconnected learning environments.
+## Working
 
-**AI Exam Tutor Workflow**
+**AI Tutor Workflow**
+- Students select subjects or upload academic materials.
+- The system identifies relevant learning content.
+- Students interact with the AI Tutor to understand concepts, solve problems, and prepare for examinations.
+- Learning activities and progress can be recorded for future reference.
 
-Student Profile → Select Semester and Subject → Choose Topic or Learning Material → AI-Assisted Learning → Revision and Progress Tracking.
+**AI Coach Workflow**
+- Students define career goals and technical skills.
+- The system helps organize personalized learning roadmaps.
+- Students work on recommended tasks, coding practice, and interview preparation.
+- Progress information supports future recommendations.
 
-**AI Career Coach Workflow**
+**Shared AI Memory**
+- Relevant student information and learning context are maintained.
+- Previous interactions help provide continuity between sessions.
+- Tutor and Coach can use relevant shared context while keeping academic and career activities organized.
 
-Student Profile → Select Career Goal → Assess Skills → Generate Learning Roadmap → Technical Practice → Progress Tracking.
+## Main Application Navigation
 
-Both workspaces are designed to share relevant student context through the persistent memory architecture, allowing the platform to maintain continuity between academic and career development.
+- **Home:** Personalized dashboard with learning summaries, recent activity, and quick access to features.
+- **Tutor:** Academic assistance, subject management, document-based learning, and examination preparation.
+- **Coach:** Career guidance, skill development, coding practice, and interview preparation.
+- **My Progress:** Learning history, task completion, skill progress, and performance analytics.
+- **Profile:** Student information, preferences, and account settings.
 
 ## System Architecture
 
+Studix follows a modular architecture that separates the user interface, AI services, student information, and learning records.
+
 ```text
-                 STUDIX
-                    |
-              Student Dashboard
-                    |
-          +---------+---------+
-          |                   |
-       AI Tutor           AI Coach
-          |                   |
-   Academic Learning    Career Development
-          |                   |
-          +---------+---------+
-                    |
-             Shared Memory
-                    |
-            Context Retrieval
-                    |
-             AI Integration
-                    |
-              Data Layer
+                    STUDIX
+                       |
+               Student Dashboard
+                       |
+             ---------------------
+             |                   |
+          AI Tutor            AI Coach
+             |                   |
+      Academic Learning     Career Development
+             |                   |
+      Document Intelligence  Learning Roadmaps
+             |                   |
+             ---------------------
+                       |
+                Shared AI Memory
+                       |
+                Context Retrieval
+                       |
+                 AI Service Layer
+                       |
+                Gemini Integration
+                       |
+                 Backend Services
+                       |
+              Database and Storage
+                       |
+               Progress Analytics
 ```
 
 ## Technology Stack
 
+- **Mobile Application:** Flutter and Dart.
+- **Web Application:** Responsive Web Architecture.
+- **Backend:** Supabase.
+- **Database:** PostgreSQL.
+- **Vector Database:** pgvector.
+- **Authentication:** Supabase Authentication.
+- **Cloud Storage:** Supabase Storage.
+- **Server-side Functions:** Supabase Edge Functions.
+- **AI Integration:** Google Gemini API.
+- **AI Architecture:** Retrieval-Augmented Generation (RAG).
+- **Semantic Search:** Embeddings and Vector Search.
+- **Version Control:** Git and GitHub.
+- **Cloud Development:** GitHub Codespaces.
+- **CI/CD:** GitHub Actions.
 
- Frontend : React 19, TypeScript 
- Build Tool : Vite 8 
- Styling : Tailwind CSS 4 
- AI Integration : Google Gemini API 
- Backend & Server : Node.js, Express.js 
- Animations : Motion 
- Icons : Lucide React 
- Environment Management : dotenv 
- Development Tools : TSX, esbuild, Autoprefixer 
- Version Control : Git, GitHub 
+## Application Platforms
 
-## Project Structure
+Studix is designed to support both mobile and web experiences.
 
-```text
-STUDIX/
-│
-├── public/
-│   └── assets/
-│
-├── src/
-│
-├── .env.example
-├── .gitignore
-├── index.html
-├── package.json
-├── tsconfig.json
-└── vite.config.ts
-```
+- **Mobile:** Flutter-based interface with touch-friendly navigation and layouts.
+- **Web:** Responsive interface with expanded dashboards, learning views, and analytics.
+
+Both platforms are intended to share the same backend services, student profile, AI capabilities, and learning records.
+
+## Security and Privacy
+
+The intended architecture includes:
+
+- Secure user authentication.
+- Row Level Security (RLS) for user-specific data.
+- Private document storage.
+- Secure handling of AI API keys.
+- Input validation and access control.
+- User control over personal learning information and memory.
+
+## Development Environment
+
+The development workflow focuses on cloud-based tools to support efficient development.
+
+- GitHub for version control and project collaboration.
+- GitHub Codespaces for cloud development.
+- Supabase for backend and database services.
+- GitHub Actions for automated workflows.
+
+## Development Roadmap
+
+1. Establish the design system and application structure.
+2. Develop the dashboard and navigation.
+3. Build the Tutor and Coach interfaces.
+4. Set up authentication and database architecture.
+5. Integrate AI chat functionality.
+6. Implement document processing and RAG.
+7. Develop persistent AI memory.
+8. Add career roadmaps and task management.
+9. Build progress analytics and learning history.
+10. Perform testing, security checks, and deployment.
 
 ## Developer
 

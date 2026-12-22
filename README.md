@@ -4,7 +4,7 @@
 
 ## About :
 
-Studix is an AI-powered learning platform designed to support students throughout their academic and career journeys. It combines intelligent exam preparation, personalized career guidance, learning progress tracking, and contextual AI memory in one platform.
+Studix is an AI-powered learning platform designed to support students throughout their academic and career journeys. It combines intelligent exam preparation, personalized career guidance, learning progress tracking, and contextual AI memory in one platform. 
 
 The goal is to create a continuous learning experience where students can manage their academic goals, strengthen technical skills, and prepare for future career opportunities.
 
